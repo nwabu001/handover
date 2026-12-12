@@ -15,6 +15,8 @@ Built for Netlify Unwrapped 2026 (work tools track) on **Netlify AI Gateway** an
 5. **Colleagues ask questions.** The assistant answers only from your handover. If the answer isn't there, it says so and points to a person you listed. It never invents facts or contacts.
 6. **Catch up when you're back.** Every question is logged in Netlify Database. One click writes a "while you were away" summary of what people asked and what to follow up on. Turn any unanswered question into an FAQ entry so the next person gets it right.
 
+**Live:** https://handover-holiday.netlify.app · **Code:** https://codeberg.org/nwabu001/handover
+
 Try the sample at `/h/demo` (and the owner's view at `/h/demo/manage`).
 
 ## How the Netlify primitives power it

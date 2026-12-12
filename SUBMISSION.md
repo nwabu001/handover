@@ -1,12 +1,12 @@
 # Netlify Unwrapped submission: Handover
 
-Fill in the two links after deploying (see CLAUDE_CODE_HANDOFF.md).
+Deployed and verified on 2026-12-12.
 
 | Field | Answer |
 | --- | --- |
 | App name | Handover |
-| Live URL | `https://YOUR-SITE.netlify.app` |
-| Code link | `https://github.com/YOUR-GITHUB/handover` |
+| Live URL | https://handover-holiday.netlify.app |
+| Code link | https://codeberg.org/nwabu001/handover |
 | Track or theme | Track 2: work tools |
 | Featured primitive | Netlify AI Gateway (core), with Netlify Database |
 | Team | Solo |
