@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /h/demo
+Disallow: /h/
+Disallow: /api/
